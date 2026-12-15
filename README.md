@@ -70,7 +70,7 @@ All species and survey markers use black outlines for visibility against the sat
 
 ### **Overlay Layers**
 
-- **Plague Cases (1939–2023)** – Historical plague occurrence records displayed as white target/bullseye markers with black concentric rings. Each point is clickable to reveal case attributes in a popup. Displayed by default.
+- **Plague Cases (1939–2026)** – Historical plague occurrence records displayed as white target/bullseye markers with black concentric rings. Each point is clickable to reveal case attributes in a popup. Displayed by default.
 - **Madagascar ADMIN2 Boundaries** – District-level administrative boundaries rendered as outline-only polygons. Stroke color automatically adapts (white when the risk layer is active, black otherwise) for contrast.
 
 ### **Interactive Legend**
