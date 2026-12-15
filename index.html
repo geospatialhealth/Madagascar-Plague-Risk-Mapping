@@ -672,7 +672,7 @@
                             return L.marker(latlng, { icon: icon });
                         },
                         onEachFeature: function(feature, layer) {
-                            var popupContent = '<h3>Plague Cases (1939–2023)</h3><table>';
+                            var popupContent = '<h3>Plague Cases (1939–2026)</h3><table>';
                             for (var key in feature.properties) {
                                 if (feature.properties.hasOwnProperty(key)) {
                                     var value = feature.properties[key];
